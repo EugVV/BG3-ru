@@ -87567,7 +87567,7 @@ You can get camp supplies from traders or by exploring the world.</content>
 	<content contentuid="h60a2824bg6a3cg4a2cga8c5g532f9de70374" version="2">The situation demands more of you than any other, but you would not become an illithid in vain. Your transformation is the missing piece. It &lt;i&gt;must&lt;/i&gt; be you.</content>
 	<content contentuid="h60a2abcbgf14eg4d2cg8e65gba8ff7bc3f72" version="1">Punished? Gods - what has he done?</content>
 	<content contentuid="h60a2c713g788eg4d52gb8ebgd2b08eaf9d88" version="1">Toggle Overview Map</content>
-	<content contentuid="h60a3f0acgf217g4e21gb1bdg25d53e49b4a6" version="4">Hostile argets drop everything and become &lt;LSTag Type="Status" Tooltip="FEARED"&gt;Fearful&lt;/LSTag&gt;: they have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="AbilityCheck"&gt;Ability Checks&lt;/LSTag&gt; and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt;.</content>
+	<content contentuid="h60a3f0acgf217g4e21gb1bdg25d53e49b4a6" version="4">Hostile targets drop everything and become &lt;LSTag Type="Status" Tooltip="FEARED"&gt;Fearful&lt;/LSTag&gt;: they have &lt;LSTag Tooltip="Disadvantage"&gt;Disadvantage&lt;/LSTag&gt; on &lt;LSTag Tooltip="AbilityCheck"&gt;Ability Checks&lt;/LSTag&gt; and &lt;LSTag Tooltip="AttackRoll"&gt;Attack Rolls&lt;/LSTag&gt;.</content>
 	<content contentuid="h60a41ce4g62a7g419fgb252gfc22676bd751" version="4">Assassin's Folly</content>
 	<content contentuid="h60a42867g63bdg433dga19fga46fdb0fee42" version="1">The Absolute is this 'master'. I'm sure of it.</content>
 	<content contentuid="h60a4ab8ag7958g4524gb57bga57ff6045603" version="1">*Your mind turns to the future. Does happiness lurk in the remote corners of the Coast? Does it lurk anywhere at all for one stuck in the skin of a monster?*</content>
@@ -199894,6 +199894,7 @@ Fully resting requires &lt;LSTag Tooltip="CampSupplies"&gt;camp supplies&lt;/LST
 	<content contentuid="hdb3ef09dg68ceg4965gb393g830a5799ae67" version="2">We killed a humanoid for the mind flayer - hopefully this will sate its hunger.</content>
 	<content contentuid="hdb3f0b25g0372g4afeg955dg658f1529b625" version="2">It's time, Astarion - we need the dead on our side!</content>
 	<content contentuid="hdb3f3096g7061g45bbgb433g7283a531d956" version="2">Sharp-Eye Sluck</content>
+	<content contentuid="hdb3f8cdbg59bag40e7gbb84g77c7df196dbe" version="1">| ([1] Blocked by armour) |</content>
 	<content contentuid="hdb3ff9bege5a0g495fga34dg4829a74f89ac" version="1">It &lt;i&gt;was &lt;/i&gt;scary how many goblin clubs she could carry.</content>
 	<content contentuid="hdb40997cg9167g4462gac76gf2ee84239cf2" version="2">Whatever. I'm not afraid of the dark.</content>
 	<content contentuid="hdb409f0eg945eg45e0g8238g630ce63350e5" version="3">I'd been looking for you myself. You're a very hard man to find.</content>
