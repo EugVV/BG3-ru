@@ -72888,7 +72888,7 @@ FSR увеличивает частоту кадров, используя дв�
 	<content contentuid="h55c00c44g1c94g43b9g8b9cgadce1ece1278" version="2">Вручает хирургу покрытый коркой засохшей крови ржавый шприц, позволяя тому сотворить заклинание &lt;LSTag Type="Spell" Tooltip="Target_SurgeryAttack_Syringe_Surgeon"&gt;«Больно не будет»&lt;/LSTag&gt;.</content>
 	<content contentuid="h55c01730g5df2g4e4dg8df4g2d64079615da" version="1">Ловкость рук цели</content>
 	<content contentuid="h55c03a80gffb9g4ec7g9555g828159f39d64" version="1">Кожаный доспех дроу</content>
-	<content contentuid="h55c0c65fg8959g48acgbc6dgf0082459e9d0" version="2">Аткатла, Монетный Град. Будь портал открыт, можно было бы похитить все их богатства.</content>
+	<content contentuid="h55c0c65fg8959g48acgbc6dgf0082459e9d0" version="2">Аткатла, Город Монет. Будь портал открыт, можно было бы похитить все их богатства.</content>
 	<content contentuid="h55c0dea9gbbb0g430fgb9d3gabab2497ba35" version="2">Неофитка… Абсолют…</content>
 	<content contentuid="h55c12785g7db1g4fd9gbb8fgacc5f43c53ae" version="1">Если ты правда думаешь, что это правильный путь…</content>
 	<content contentuid="h55c1c540gf3fag409eg96fcgefb071a50802" version="1">А, ещё одна глава легенды об Орфее.</content>
@@ -90563,7 +90563,7 @@ FSR увеличивает частоту кадров, используя дв�
 	<content contentuid="h6a92f57ag920ag4463gbcfag465022a3fd8f" version="1">У парня был паразит в голове — а они думали, он осенён благодатью? Избран?! Что это за бред?</content>
 	<content contentuid="h6a92f835g7378g49a1g8f07g9b63a6063d72" version="1">Я пропущу мимо ушей твой комментарий, потому что ты явно не понимаешь всей &lt;i&gt;серьёзности&lt;/i&gt; происходящего.</content>
 	<content contentuid="h6a934bcag3b03g433dgad15gd18acb1a8ab9" version="2">Позволяет в качестве &lt;LSTag Tooltip="Action"&gt;действия&lt;/LSTag&gt; принимать облик дикого зверя. Превращаться в зверя можно два раза до &lt;LSTag Tooltip="ShortRest"&gt;короткого отдыха&lt;/LSTag&gt;.</content>
-	<content contentuid="h6a936e8bg0b3eg4e46g9ae1g942b2f9c492f" version="2">Путь в Аткатлу, Монетный Град. Рафаил любит попутешествовать.</content>
+	<content contentuid="h6a936e8bg0b3eg4e46g9ae1g942b2f9c492f" version="2">Путь в Аткатлу, Город Монет. Рафаил любит попутешествовать.</content>
 	<content contentuid="h6a939dd0gf808g45a5g8b52g63cd0840e242" version="1">Надеюсь, мы скоро встретим тут нашего любезного Рафаила.</content>
 	<content contentuid="h6a93cc66g1270g4edegadf3gfabdd179d37e" version="1">&lt;i&gt;Бросить ему свиток.&lt;/i&gt;</content>
 	<content contentuid="h6a93f97ag420ag4528g964eg07cd8080e2f3" version="3">Что чувствую?</content>
@@ -127309,7 +127309,7 @@ P.S. Кажется, он подозревает, что за ним наблю�
 	<content contentuid="h9541fb58g6e24g4a9egb988g372ad9ada854" version="4">*Кажется, у твоей жертвы были друзья в страже.*</content>
 	<content contentuid="h95420cfbgcc9cg4201g862dg3dc31eeb9fb2" version="2">&lt;i&gt;Я всегда знал, что у тебя мягкое сердце.&lt;/i&gt;</content>
 	<content contentuid="h9542ca57g0ce9g494bg980fgcfb6c445acb6" version="5">О. Наш уважаемый гость. Подойди, прошу тебя — нам нужно многое обсудить. </content>
-	<content contentuid="h9543312cg1f85g4343g8f53ga34ec6fc3005" version="3">Аткатла, Монетный Град, столица Амна. Говорят, там улицы вымощены золотом.</content>
+	<content contentuid="h9543312cg1f85g4343g8f53ga34ec6fc3005" version="3">Аткатла, Город Монет, столица Амна. Говорят, улицы там вымощены золотом.</content>
 	<content contentuid="h954357b2g9503g49b9g9b7fgce004798c6fd" version="2">Эй! Ты мне не говорил, что дружишь со скелетиком!</content>
 	<content contentuid="h95436a95g3123g4db4g933cga3f40838642f" version="1">Отлично. Значит — по зубам.</content>
 	<content contentuid="h95436da2gfce4g41e0gb1afgd1bdab9a9206" version="2">&lt;i&gt;Я всегда могу присоединиться к своим собратьям в Андердарке.&lt;/i&gt;</content>
